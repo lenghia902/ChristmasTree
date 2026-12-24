@@ -1,0 +1,7 @@
+GIÁNG SINH CỦA QUỲNH VY
+1. Giải nén toàn bộ. Trong thư mục images, thêm 1.jpg, 2.jpg và 3.jpg theo thứ tự quà đỏ, vàng, xanh. Ảnh thiếu sẽ hiện tranh mùa đông.
+2. Nút “Nghe nhạc” mở link YouTube trong tab hoặc ứng dụng riêng. Để phát ngay trong thiệp, đặt nhạc bạn được phép sử dụng vào music/nhac.mp3 hoặc music/nhac.m4a rồi tải lại trang. Chạm nốt nhạc để bật hoặc tắt.
+3. Mở index.html trong trình duyệt. Vuốt để xoay cây. Chạm từng hộp quà để xem ảnh và lời chúc. Nút tròn góc trái phát lại màn đếm ngược.
+4. Muốn sửa lời chúc, mở script.js và tìm const wishes. Sửa tên và thư trong index.html.
+5. Khi chia sẻ bản thư mục, gửi cả thư mục đã nén, hoặc đăng toàn bộ nội dung cùng cấu trúc lên hosting tĩnh. Người có quyền truy cập vào hosting có thể tải ảnh và nhạc. Tránh công khai ảnh riêng tư.
+6. Để gửi duy nhất một file, dùng bản Soạn quà riêng, chọn ảnh và nhạc từ máy rồi bấm Tải thiệp để gửi. Bản soạn không tự đọc thư mục images. Trình xem tệp trong ứng dụng nhắn tin có thể không chạy JavaScript, hãy mở bằng trình duyệt.

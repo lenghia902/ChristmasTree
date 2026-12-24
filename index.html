@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#020c0a">
+<title>Merry Christmas · Gửi Quỳnh Vy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="card">
+  <canvas id="bgScene" aria-hidden="true"></canvas>
+  <canvas id="scene" role="img" aria-label="Cây thông Giáng sinh, kéo sang hai bên để xoay."></canvas>
+  <button class="round" id="again" aria-label="Xem lại từ đầu" title="Xem lại từ đầu"><svg viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></svg></button>
+  <button class="round" hidden id="sound" aria-label="Bật nhạc" title="Bật nhạc" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M9 17V5l11-2v12"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="17" cy="15.5" rx="3" ry="2.5"/><path class="mute" d="m3 3 18 18" style="stroke:#07140d;stroke-width:4"/><path class="mute" d="m3 3 18 18"/></svg></button>
+  <a id="tune" class="round" target="_blank" rel="noopener noreferrer" href="https://www.youtube.com/watch?v=kVrz_bxGT2Q&amp;list=RDkVrz_bxGT2Q&amp;start_radio=1" title="Nghe nhạc trên YouTube" aria-label="Nghe nhạc trên YouTube"><svg viewBox="0 0 24 24"><rect x="1" y="4.5" width="22" height="15" rx="4"/><path fill="currentColor" stroke="none" d="M10 8v8l6-4z"/></svg>Nghe nhạc</a>
+  
+  <img id="heartPhoto" hidden alt="Kỷ niệm của hai đứa">
+  <div id="polaroids" aria-label="Ảnh kỷ niệm quanh cây thông"></div>
+  <div id="parcels" aria-label="Các hộp quà Giáng sinh"></div>
+  <div id="cue">Chạm vào ảnh hoặc mở một hộp quà</div>
+  <button id="treeTap" hidden></button>
+  <p id="hint">Chạm để bật nhạc</p>
+  <div id="intro" aria-hidden="true">Giáng sinh an lành</div>
+  <section id="greeting">
+    <h1>Merry Christmas</h1>
+    <!-- Đổi tên người nhận ở đây và trong thư bên dưới. -->
+    <p id="to">Gửi Quỳnh Vy <i>♥</i></p>
+  </section>
+  <button id="open"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2.5"/><path d="m3 7 9 6 9-6"/></svg>Mở thư của tớ</button>
+  <div id="gate">
+    <button id="enter" type="button" aria-label="Chạm để xem thiệp Giáng sinh">
+      <svg class="env-art" viewBox="0 0 320 260" aria-hidden="true">
+        <!-- Nền đỏ san hô hình tim mềm & viền nét mảnh -->
+        <path d="M160 56 C192 8 272 14 278 96 C284 166 226 206 168 228 C102 222 44 176 42 118 C40 62 96 48 160 56 Z" fill="#e45c54"/>
+        <path d="M164 52 C202 18 282 32 288 106 C294 174 230 218 164 232 C94 226 36 172 36 110 C36 52 104 42 164 52 Z" fill="none" stroke="#e45c54" stroke-width="2.4" opacity=".9"/>
+        <!-- Nắp mở phía sau phong bì -->
+        <path d="M90 120 L154 64 Q164 56 174 64 L238 120 Z" fill="#1e1515"/>
+        <!-- Tấm thiệp trắng nhô lên khỏi phong bì -->
+        <g class="env-letter">
+          <rect x="104" y="82" width="120" height="106" rx="8" fill="#ffffff"/>
+          <text x="164" y="116" text-anchor="middle" fill="#1e1515" font-family="Vibes,cursive" font-size="28">Merry</text>
+          <text x="164" y="140" text-anchor="middle" fill="#1e1515" font-family="Vibes,cursive" font-size="27">Christmas</text>
+        </g>
+        <!-- Thân phong bì xanh rêu -->
+        <path d="M90 120 H238 V216 Q238 224 230 224 H98 Q90 224 90 216 Z" fill="#3a564b"/>
+        <!-- Nếp gấp 2 bên -->
+        <path d="M90 120 L156 168 L90 218 Z" fill="#466659"/>
+        <path d="M238 120 L172 168 L238 218 Z" fill="#466659"/>
+        <!-- Đường viền đen nhấn nếp gấp -->
+        <path d="M90 120 L164 172 L238 120" fill="none" stroke="#1e1515" stroke-width="4" stroke-linejoin="round"/>
+        <!-- Nắp tam giác mặt trước -->
+        <path d="M92 222 L157 166 Q164 160 171 166 L236 222 Q234 224 230 224 H98 Q94 224 92 222 Z" fill="#4f7264"/>
+        <path d="M94 222 L157 166 Q164 160 171 166 L234 222" fill="none" stroke="#1e1515" stroke-width="2.5" stroke-linejoin="round" opacity=".55"/>
+        <!-- Trái tim giữa phong bì -->
+        <path d="M164 210 C164 210 148 199 148 189 C148 183 153 180 158 182 C161 183 163 186 164 188 C165 186 167 183 170 182 C175 180 180 183 180 189 C180 199 164 210 164 210 Z" fill="#1e1515"/>
+        <!-- 3 tia lấp lánh góc trên phải -->
+        <g stroke="#1e1515" stroke-width="3.2" stroke-linecap="round">
+          <line x1="224" y1="78" x2="221" y2="66"/>
+          <line x1="232" y1="84" x2="241" y2="75"/>
+          <line x1="235" y1="93" x2="246" y2="92"/>
+        </g>
+        <!-- Đường bay nét đứt uốn lượn -->
+        <path d="M148 214 C124 202 104 188 110 174 C116 162 134 168 130 184 C125 202 90 198 76 172 C62 146 66 112 88 94" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="6 7"/>
+        <!-- Máy bay giấy xanh rêu -->
+        <g class="env-plane">
+          <polygon points="56,74 132,48 114,106 94,88" fill="#466659"/>
+          <polygon points="82,82 132,48 94,88 86,104" fill="#1e1515"/>
+          <polygon points="94,88 114,106 86,104" fill="#324c42"/>
+        </g>
+      </svg>
+      <span class="env-cta">Chạm để xem</span>
+    </button>
+  </div>
+</main>
+<dialog id="letter" aria-labelledby="dear">
+  <button id="close" aria-label="Đóng thư"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <h2 id="dear">Quỳnh Vy ơi,</h2>
+  <p>Tớ biết cậu hay dễ khóc, mà bận bịu nhiều là cũng dễ stress. Nên Noel này tớ không chúc cậu lúc nào cũng phải mạnh mẽ đâu.</p>
+  <p>Muốn khóc thì cứ khóc nha. Khóc không có nghĩa là cậu yếu đuối, chỉ là trái tim cậu mềm và cảm nhận mọi thứ sâu hơn một chút thôi.</p>
+  <p>Khi mệt quá thì cho phép mình nghỉ. Việc chưa xong có thể để mai, còn cậu thì nhớ ăn ngon, ngủ đủ đã. Cậu không cần giỏi giang cả ngày mới đáng được thương.</p>
+  <p>Hôm nào nặng lòng, cứ nhắn tớ. Chẳng cần kể đầu đuôi, gửi một cái sticker khóc nhè là tớ hiểu rồi.</p>
+  <p>Giáng sinh an lành nha. Mong năm mới dịu dàng với cậu.</p>
+  <p class="sign">Nghĩa <span>♥</span></p>
+</dialog>
+<dialog id="memory" aria-labelledby="giftTitle">
+  <button class="dismiss" aria-label="Đóng quà"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+  <h2 id="giftTitle"></h2>
+  <div class="frame" id="photo"></div>
+  <p id="wish"></p>
+  <div class="pager"><button id="next">Quà tiếp theo</button></div>
+</dialog>
+
+<script id="keepsakes" type="application/json">{"photos":["","",""],"wishes":[],"song":""}</script>
+<script src="script.js"></script>
+</body></html>
